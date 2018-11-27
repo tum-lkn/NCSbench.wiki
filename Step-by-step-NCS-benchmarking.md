@@ -99,7 +99,7 @@ jupyter-notebook ./plotter.ipynb
 After that the notebook is started in your browser and can be executed.
 The notebook script is referencing the sample measurement in `../measurement/platform-a-wireless`.
 It takes the files contained in the measurement folder and generates plots.
-A sample output is available in the same folder named `plotter_sample_output.html`.
+A sample output is available in the same folder named [`plotter_sample_output.html`](http://htmlpreview.github.io/?https://github.com/tum-lkn/NCSbench/blob/master/benchmark/plots/plotter_sample_result.html).
 
 The sample measurements generated are the same as used in [our paper](https://mediatum.ub.tum.de/doc/1462178/995631282938.pdf).
 
