@@ -4,7 +4,7 @@ A Networked Control System (NCS) is a [control system](https://en.wikipedia.org/
 
 Our NCS platform is built using the [Lego Mindstorms](https://www.lego.com/en-us/mindstorms), communicates using standard TPC/IP network interfaces, and is programmed using the Python programming language. 
 
-[videolink](uploads/076ea288dc1dd088d8c4b9ba7e38d4da/VID-20181003-WA0011.mp4)
+<iframe width=“560” height=“315" src=“https://www.youtube.com/embed/Nfe9fpJcDL4” frameborder=“0" allow=“accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture” allowfullscreen></iframe>
 
 With this project, we provide the first open-source platform that enables the [benchmarking](https://en.wikipedia.org/wiki/Benchmark_(computing)) of NCS: **NCSbench**.
 
