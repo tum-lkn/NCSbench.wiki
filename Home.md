@@ -4,7 +4,7 @@ A Networked Control System (NCS) is a [control system](https://en.wikipedia.org/
 
 Our NCS platform is built using the [Lego Mindstorms](https://www.lego.com/en-us/mindstorms), communicates using standard TPC/IP network interfaces, and is programmed using the Python programming language. 
 
-<iframe width=“560” height=“315" src=“https://www.youtube.com/embed/Nfe9fpJcDL4” frameborder=“0" allow=“accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture” allowfullscreen></iframe>
+[![Two Way Inverted Pendulum Robot](https://img.youtube.com/vi/Nfe9fpJcDL4/0.jpg)](https://www.youtube.com/watch?v=Nfe9fpJcDL4)
 
 With this project, we provide the first open-source platform that enables the [benchmarking](https://en.wikipedia.org/wiki/Benchmark_(computing)) of NCS: **NCSbench**.
 
@@ -26,9 +26,8 @@ The following **set up instructions** will get you a copy of the NCSbench plafto
 
 The **examplary operation** of the NCSbench platform is shown in the video below, and refers to the benchmarking scenario A-wireless presented in this [paper](https://mediatum.ub.tum.de/doc/1462178/995631282938.pdf).
 
- 
-![Balancing Robot](uploads/4a258057ea11ef36d47230bba446d547/balancing__2_.mp4)
 
+[![Two Way Inverted Pendulum Robot](https://img.youtube.com/vi/ykF3E8TuhA4.jpg)](https://www.youtube.com/watch?v=ykF3E8TuhA4)
 
 ## Documentation of NCSbench platform
 
