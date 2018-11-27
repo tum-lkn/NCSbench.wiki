@@ -25,7 +25,7 @@ C: $ source venv/src/activate
 C: $ pip3 install -r requirements-controller.txt
 ```
 
-Finally, set up a **static IP** network connection on the Controller. To do this, open a terminal and run [UPDATE ME]:
+Finally, set up a **static IP** network connection on the Controller. To do this, open a terminal and run:
 
     C: $ sudo ip addr add 192.168.10.2/24 dev en5
     C: $ sudo ip link set down dev en0 && sudo ip link set up dev en5
@@ -42,7 +42,7 @@ Start the Robot. The first time it will not have a working network configuration
 *  Gateway: 192.168.10.1
 
 On the robot no further dependencies need to be installed. 
-<img align="right" src="uploads/2a44b4726568278292abaafa2e4de0c8/sshOutput.png" width="375">
+<img align="right" src="uploads/2a44b4726568278292abaafa2e4de0c8/sshOutput.png" width="350">
 
 
 Finally, establish a remote **SSH connection** to the Robot and **clone the repository**. In general, this can be done from any computer, and, in this tutorial, we will use the Controller to do this. As shown on the [EV3 website](https://www.ev3dev.org/docs/tutorials/connecting-to-ev3dev-with-ssh/), you can do this using the following command:
@@ -61,7 +61,7 @@ Let's start by checking that the Controller and Robot are successfully connected
 C: $ ping 192.168.10.3
 ```
 
-Then, **start the Robot's script**. To do this, navigate in the *src* folder and execute *robot.sh*. The script takes  the address of the Controller as unique argument:
+Then, **start the Robot's script**. To do this, navigate in the *src* folder and execute *robot.sh*. The script takes  the address of the Controller as a unique argument:
 
 ```
 R: $ cd src
@@ -70,10 +70,10 @@ R: $ sudo ./robot.sh 192.168.0.2
 
 Now, **calibrate the Robot's sensors**. Lay down the Robot on its back (see picture on the left), then press the up button (N. 2) to start the calibration. When the calibration is done, the Robot will start sending sensor data to the Controller.
 
-<img src="uploads/ecd1ddd63cc12a4f3c43d0d3e5c5b4ee/IMG_20181127_114740_018.jpg" width="375"> | <img src="uploads/8f47964997cc272d8fec0d6db1526862/ev3-buttons.png" width="375">
+<img src="uploads/ecd1ddd63cc12a4f3c43d0d3e5c5b4ee/IMG_20181127_114740_018.jpg" width="350"> | <img src="uploads/8f47964997cc272d8fec0d6db1526862/ev3-buttons.png" width="350">
 
 
-Now it's possible to **start the benchmark experiment** on the Controller. Every experiment logs data for a duration of D seconds, and stores them in the measurement folder MEAS_FOLDER. The logged data consists in real-time values of the NCS and packets of the Controller's network interface NET_IF. 
+Now it's possible to **start the benchmark experiment** on the Controller. Every experiment logs data for a duration of D seconds, and stores them in the measurement folder MEAS_FOLDER. The logged data consists of real-time values of the NCS and packets of the Controller's network interface NET_IF. 
 In our example, we store in the folder *hello-world* data for a duration of *60s* from the Controller's network interface *en5*.
 
 To start it, **run the controller.sh script** by specifying, additionally, the IP address of the Robot:
@@ -83,8 +83,8 @@ To start it, **run the controller.sh script** by specifying, additionally, the I
 
 Finally, lift the Robot to the vertical position to close the loop. The Controller will reply to the Robot's sensor data only when it reaches the vertical position. When this happens, the messages *Control loop started.* will appear on the Robot's and Controller's shell scripts.    
 
-<img align="center" src="uploads/b592fb521da596c0a7941d4120d4fe73/controllerRunOutput.png" width="750"> 
-<img align="center" src="uploads/1517fd91d964c2f5e41ffc3561d7a755/robotrunOutput.png" width="750">
+<img align="center" src="uploads/b592fb521da596c0a7941d4120d4fe73/controllerRunOutput.png" width="700"> 
+<img align="center" src="uploads/1517fd91d964c2f5e41ffc3561d7a755/robotrunOutput.png" width="700">
 
 ## 3. Visualize the NCS benchmark results
 
