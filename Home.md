@@ -50,7 +50,7 @@ Zenit Music and [Thomas Seel](http://www.control.tu-berlin.de/User:Thomas_Seel).
 
 This work was supported by the DFG Priority Programme 1914 Cyber-Physical Networking grant numbers KE1863/5-1, RA516/12-1, and CA595/71.
 
-We would like to thank Ms. Eleonora Potestio for shooting the video of the platform.
+We would like to thank Ms. Eleonora Potestio for shooting the videos of the platform.
 
 ## License
 
