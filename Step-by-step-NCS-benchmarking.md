@@ -72,7 +72,7 @@ R: $ sudo ./robot.sh 192.168.0.2
 
 Now, **calibrate the Robot's sensors**. Lay down the Robot on its back (see picture on the left), then press the up button (N. 2) to start the calibration. When the calibration is done, the Robot will start sending sensor data to the Controller.
 
-<img src="uploads/ecd1ddd63cc12a4f3c43d0d3e5c5b4ee/IMG_20181127_114740_018.jpg" width="300"> | <img src="uploads/8f47964997cc272d8fec0d6db1526862/ev3-buttons.png" width="300">
+<img src="uploads/ecd1ddd63cc12a4f3c43d0d3e5c5b4ee/IMG_20181127_114740_018.jpg" width="325"> <img src="uploads/8f47964997cc272d8fec0d6db1526862/ev3-buttons.png" width="325">
 
 
 Now it's possible to **start the benchmark experiment** on the Controller. Every experiment logs data for a duration of D seconds, and stores them in the measurement folder MEAS_FOLDER. The logged data consists of real-time values of the NCS and packets of the Controller's network interface NET_IF. 
