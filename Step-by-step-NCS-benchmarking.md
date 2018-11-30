@@ -1,5 +1,7 @@
 The entire NCSbench platform is based on Unix systems and runs on Python. Unix enables high flexibility in choosing the designs that can be deployed in the framework, and Python provides a simple and broad way to program the interfaces of our NCSbench platform.
 
+The Robot is built by following the [default instructions](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-model-core-set-gyro-boy-f8a14d8e3d0e63fa23b87f798bf197f4.pdf) of the Gyro Boy robot of the Lego Mindstorms Education EV3 Core Set until step 61.
+
 As the NCSbench platform requires a **Robot (R)** and a **Controller (C)**, two devices need to be set up. We assume that the Robot runs on the Lego Mindstorms platform and the Controller on a standard PC.
 Additionally, we assume that an [arbitrary IP network interface](https://www.ev3dev.org/docs/networking/) is available on both Controller and Robot, and used for network connection. 
 
