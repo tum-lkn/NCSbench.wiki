@@ -1,12 +1,12 @@
 # NCSbench - Reproducible Benchmarking Platform for Networked Control Systems 
 
+With this project, we provide the first open-source platform that enables the [benchmarking](https://en.wikipedia.org/wiki/Benchmark_(computing)) of NCS: **NCSbench**.
+
 A Networked Control System (NCS) is a [control system](https://en.wikipedia.org/wiki/Control_system) that operates over a [communication network](https://en.wikipedia.org/wiki/Telecommunications_network) and consists of a [sensor](https://en.wikipedia.org/wiki/Sensor), an [actuator](https://en.wikipedia.org/wiki/Actuator), a control logic, and a physical robot under control.
 
 Our NCS platform is built using the [Lego Mindstorms](https://www.lego.com/en-us/mindstorms), communicates using standard TPC/IP network interfaces, and is programmed using the Python programming language. 
 
 [![Two Way Inverted Pendulum Robot Assembly](https://img.youtube.com/vi/ykF3E8TuhA4/0.jpg)](https://www.youtube.com/watch?v=ykF3E8TuhA4)
-
-With this project, we provide the first open-source platform that enables the [benchmarking](https://en.wikipedia.org/wiki/Benchmark_(computing)) of NCS: **NCSbench**.
 
 We create this by combining the joint expertise of **control** systems, **computing** systems, and **communication** network domains.
 The implementation was developed keeping in mind **reproducibility** design principles, providing a platform that can easily be reproduced and deployed by anybody.
