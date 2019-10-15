@@ -15,7 +15,7 @@ All the software and hardware components used in the platform are low-cost and h
 The platform was developed for research experiments used in the following **publications**:
 
   * [S. Gallenmüller, S. Günther, M. Leclaire, S. Zoppi, F. Molinari, R. Schöffauer, W. Kellerer, G. Carle, "Benchmarking Networked Control Systems", in CPSBench2018 (CPSWeek 2018)](https://mediatum.ub.tum.de/node?id=1439792)
-  * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", arXiv preprint arXiv:1812.03071](https://arxiv.org/pdf/1812.03071.pdf)
+  * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", arXiv preprint (arXiv:1812.03071)](https://arxiv.org/pdf/1812.03071.pdf)
 
 
 ## Getting Started
