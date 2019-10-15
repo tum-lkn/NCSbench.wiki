@@ -15,16 +15,15 @@ All the software and hardware components used in the platform are low-cost and h
 The platform was developed for research experiments used in the following **publications**:
 
   * [S. Gallenmüller, S. Günther, M. Leclaire, S. Zoppi, F. Molinari, R. Schöffauer, W. Kellerer, G. Carle, "Benchmarking Networked Control Systems", in CPSBench2018 (CPSWeek 2018)](https://mediatum.ub.tum.de/node?id=1439792)
+  * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", arXiv preprint arXiv:1812.03071](https://arxiv.org/pdf/1812.03071.pdf)
 
-  * [S. Zoppi, O. Ayan, F. Molinari, Z. Music,S. Gallenmüller, G. Carle, Wolfgang Kellerer, "Reproducible Benchmarking Platform for Networked Control Systems"](https://mediatum.ub.tum.de/doc/1462178/995631282938.pdf)
 
 ## Getting Started
 
-The following **set up instructions** will get you a copy of the NCSbench plaftorm up and running on your local machine for development and testing purposes. 
+The following **set up instructions** will get you a copy of the NCSbench platform up and running on your local machine for development and testing purposes. 
 
 [Step-by-step NCS benchmarking](Step-by-step-NCS-benchmarking)
 
-The **examplary operation** of the NCSbench platform is shown in the video below, and refers to the benchmarking scenario A-wireless presented in this [paper](https://mediatum.ub.tum.de/doc/1462178/995631282938.pdf).
 
 [![Two Way Inverted Pendulum Robot](https://img.youtube.com/vi/Nfe9fpJcDL4/0.jpg)](https://www.youtube.com/watch?v=Nfe9fpJcDL4)
 
