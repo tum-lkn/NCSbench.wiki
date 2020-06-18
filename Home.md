@@ -12,13 +12,17 @@ We create this by combining the joint expertise of **control** systems, **comput
 The implementation was developed keeping in mind **reproducibility** design principles, providing a platform that can easily be reproduced and deployed by anybody.
 All the software and hardware components used in the platform are low-cost and highly accessible. 
 
-The platform was developed for research experiments used in the following **publications**:
+NCSbench was used in research projects in the following **publications**
 
+  * [S. Zoppi, O. Ayan, F. Molinari, Z. Music, S. Gallenmüller, G. Carle, W. Kellerer, "NCSbench: Reproducible Benchmarking Platform for Networked Control Systems", in CCNC 2020](https://mediatum.ub.tum.de/doc/1535105/file.pdf)
   * [S. Gallenmüller, S. Günther, M. Leclaire, S. Zoppi, F. Molinari, R. Schöffauer, W. Kellerer, G. Carle, "Benchmarking Networked Control Systems", in CPSBench2018 (CPSWeek 2018)](https://mediatum.ub.tum.de/node?id=1439792)
   * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", arXiv preprint (arXiv:1812.03071)](https://arxiv.org/pdf/1812.03071.pdf)
 
+and won the **Best Demo Award** at the [CCNC 2020, Las Vegas](https://ccnc2020.ieee-ccnc.org/program/best-demo-awards).
 
-## Getting Started
+---
+
+## 1. Getting Started
 
 The following **set up instructions** will get you a copy of the NCSbench platform up and running on your local machine for development and testing purposes. 
 
@@ -28,7 +32,9 @@ The following **set up instructions** will get you a copy of the NCSbench platfo
 [![Two Way Inverted Pendulum Robot](https://img.youtube.com/vi/Nfe9fpJcDL4/0.jpg)](https://www.youtube.com/watch?v=Nfe9fpJcDL4)
 
 
-## Documentation of NCSbench platform
+--- 
+
+## 2. Documentation of NCSbench platform
 
 NCSbench can be **extended** to benchmark different types of **control algorithms** in combination with arbitrary **communication networks**.
 
@@ -38,8 +44,9 @@ For this reason, the NCSbench platform comes with its own **documentation**, whi
   * [Communication](Communication)
   * [Logging](Logging)
 
+---
 
-## Contributors & Acknowledgements
+## 3. Contributors & Acknowledgements
 
 [Onur Ayan](https://www.ei.tum.de/en/lkn/team/ayan-onur),
 [Sebastian Gallenmüller](https://www.net.in.tum.de/members/gallenmu),
@@ -51,7 +58,9 @@ This work was supported by the DFG Priority Programme 1914 Cyber-Physical Networ
 
 We would like to thank Ms. Eleonora Potestio for shooting the videos of the platform.
 
-## License
+---
+
+## 4. License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
 
