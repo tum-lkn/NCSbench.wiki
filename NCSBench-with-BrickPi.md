@@ -5,4 +5,4 @@ BrickPi is an aggregator platform for sensors and actuators provided for LEGO Mi
  * Right motor -> MA
  * Gyro sensor -> S1
 
-### [[/uploads/brickpi_ncsbench.mov]] to watch Iverted Pendulum with BrickPi3 in action!
+### [![Inverted Pendulum with BrickPi](https://img.youtube.com/vi/v=e17_wcUxdeY/0.jpg)](https://youtu.be/e17_wcUxdeY) 
