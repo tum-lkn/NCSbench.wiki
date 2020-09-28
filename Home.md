@@ -14,9 +14,9 @@ All the software and hardware components used in the platform are low-cost and h
 
 NCSbench was used in research projects in the following **publications**
 
-  * [S. Zoppi, O. Ayan, F. Molinari, Z. Music, S. Gallenmüller, G. Carle, W. Kellerer, "NCSbench: Reproducible Benchmarking Platform for Networked Control Systems", in CCNC 2020](https://mediatum.ub.tum.de/doc/1535105/file.pdf)
+  * [S. Zoppi, O. Ayan, F. Molinari, Z. Music, S. Gallenmüller, G. Carle, W. Kellerer, "NCSbench: Reproducible Benchmarking Platform for Networked Control Systems", 2020 IEEE 17th Annual Consumer Communications & Networking Conference (CCNC)](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/gallenmueller_ccnc2020.pdf)
   * [S. Gallenmüller, S. Günther, M. Leclaire, S. Zoppi, F. Molinari, R. Schöffauer, W. Kellerer, G. Carle, "Benchmarking Networked Control Systems", in CPSBench2018 (CPSWeek 2018)](https://mediatum.ub.tum.de/node?id=1439792)
-  * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", arXiv preprint (arXiv:1812.03071)](https://arxiv.org/pdf/1812.03071.pdf)
+  * [Z. Music, F. Molinari, S. Gallenmüller, O. Ayan, S. Zoppi, W. Kellerer, G. Carle, T. Seel, J. Raisch, "Design Of a Networked Controller For a Two-Wheeled Inverted Pendulum Robot", IFAC-PapersOnLine 52.20 (2019): 169-174](https://www.control.tu-berlin.de/wiki/images/b/b8/music_etal_2019.pdf)
 
 and won the **Best Demo Award** at the [CCNC 2020, Las Vegas](https://ccnc2020.ieee-ccnc.org/program/best-demo-awards).
 
